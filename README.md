@@ -1,2 +1,4 @@
 # 20_lab
-lab
+import streamlit as st
+st.write("Hello World")
+
